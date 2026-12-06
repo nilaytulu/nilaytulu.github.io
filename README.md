@@ -1,1 +1,1 @@
-Nilaytulu AnaSayfa
+NilayTulu AnaSayfa
