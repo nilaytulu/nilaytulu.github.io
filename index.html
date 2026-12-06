@@ -1,0 +1,226 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Benim Blogum | ADS 352</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f6f8;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #ffffff;
+            padding: 25px 10%;
+            border-bottom: 1px solid #ddd;
+        }
+
+        header h1 {
+            color: #34495e;
+            font-size: 28px;
+        }
+
+        header p {
+            color: #777;
+            margin-top: 5px;
+        }
+
+        nav {
+            background-color: #34495e;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-size: 15px;
+        }
+
+        nav a:hover {
+            color: #a8d8ea;
+        }
+
+        .container {
+            width: 80%;
+            max-width: 1100px;
+            margin: 30px auto;
+        }
+
+        .welcome {
+            background-color: white;
+            padding: 30px;
+            border-radius: 8px;
+            margin-bottom: 25px;
+        }
+
+        .welcome h2 {
+            color: #34495e;
+            margin-bottom: 10px;
+        }
+
+        .blog-post {
+            background-color: white;
+            padding: 25px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            border: 1px solid #eee;
+        }
+
+        .blog-post h3 {
+            color: #34495e;
+            margin-bottom: 10px;
+        }
+
+        .blog-post .date {
+            color: #999;
+            font-size: 13px;
+            margin-bottom: 12px;
+        }
+
+        .about, .contact {
+            background-color: white;
+            padding: 25px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+
+        h2 {
+            color: #34495e;
+            margin-bottom: 12px;
+        }
+
+        footer {
+            background-color: #34495e;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                width: 92%;
+            }
+
+            header {
+                padding: 20px 5%;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 5px 8px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Benim Blogum ADS 352 Açık Kaynaklı Yazılım Geliştirme</h1>
+        <p>Bilgi, teknoloji ve yazılım üzerine kişisel blog</p>
+    </header>
+
+    <nav>
+        <a href="#anasayfa">Ana Sayfa</a>
+        <a href="#yazilar">Blog Yazıları</a>
+        <a href="#hakkimda">Hakkımda</a>
+        <a href="#iletisim">İletişim</a>
+    </nav>
+
+    <div class="container">
+
+        <section class="welcome" id="anasayfa">
+            <h2>Bloguma Hoş Geldiniz!</h2>
+            <p>
+                Bu blog, teknoloji, yazılım geliştirme ve dijital
+                dünyaya dair bilgi ve düşüncelerin paylaşılması
+                amacıyla hazırlanmıştır. Yeni şeyler öğrenmek ve
+                öğrendiklerimi paylaşmak için oluşturduğum bu
+                platformda keyifli vakit geçirmenizi dilerim.
+            </p>
+        </section>
+
+        <section id="yazilar">
+            <h2>Son Blog Yazıları</h2>
+
+            <article class="blog-post">
+                <h3>Açık Kaynaklı Yazılım Nedir?</h3>
+                <p class="date">06 Aralık 2026</p>
+                <p>
+                    Açık kaynaklı yazılımlar, kaynak kodları
+                    kullanıcıların incelemesine, değiştirmesine
+                    ve lisans koşulları çerçevesinde paylaşmasına
+                    açık olan yazılımlardır. Bu yazılımlar,
+                    teknoloji dünyasında iş birliğini ve
+                    gelişimi destekler.
+                </p>
+            </article>
+
+            <article class="blog-post">
+                <h3>Yazılım Geliştirmenin Önemi</h3>
+                <p class="date">06 Aralık 2026</p>
+                <p>
+                    Yazılım geliştirme, günlük hayatımızı
+                    kolaylaştıran dijital çözümlerin
+                    oluşturulmasını sağlar. Web siteleri,
+                    mobil uygulamalar ve bilgisayar programları
+                    yazılım geliştirmenin önemli örnekleridir.
+                </p>
+            </article>
+
+            <article class="blog-post">
+                <h3>HTML ve CSS ile Web Tasarımı</h3>
+                <p class="date">06 Aralık 2026</p>
+                <p>
+                    HTML web sayfalarının yapısını oluştururken,
+                    CSS bu sayfaların görünümünü düzenler.
+                    İki teknoloji birlikte kullanılarak
+                    kullanıcı dostu ve estetik web siteleri
+                    hazırlanabilir.
+                </p>
+            </article>
+        </section>
+
+        <section class="about" id="hakkimda">
+            <h2>Hakkımda</h2>
+            <p>
+                Teknolojiye, bilgisayarlara ve yazılım
+                geliştirmeye ilgi duyuyorum. Bu blogu,
+                öğrendiğim bilgileri paylaşmak ve yazılım
+                dünyasındaki gelişmeleri takip etmek amacıyla
+                hazırladım.
+            </p>
+        </section>
+
+        <section class="contact" id="iletisim">
+            <h2>İletişim</h2>
+            <p>
+                Blog hakkındaki görüş ve önerilerinizi
+                paylaşabilirsiniz.
+            </p>
+            <p>E-posta: ornek@blog.com</p>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>ADS 352 - Açık Kaynaklı Yazılım Geliştirme</p>
+        <p>© 2026 Benim Blogum | Tüm hakları saklıdır.</p>
+    </footer>
+
+</body>
+</html>
