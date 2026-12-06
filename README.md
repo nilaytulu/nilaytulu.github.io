@@ -1,1 +1,1 @@
-NilayTulu AnaSayfa
+NilayTülü AnaSayfa
